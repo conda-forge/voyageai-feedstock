@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: voyageai
-  version: "0.6.0"
+  version: "0.6.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/voyageai-${{ version }}.tar.gz
-  sha256: 9327de6130f8f755211470a4d135186461796c3c316488199c7485eea9213b69
+  sha256: fc16282a30c55c74ff8c5ba72070cae55c9a576202b7e3e63549a87c532e1dd2
 
 build:
   number: 0
